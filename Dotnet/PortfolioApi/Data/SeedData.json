@@ -1,0 +1,199 @@
+[
+  {
+    "id": "bio-1",
+    "content": "I am Santos de Jesus Mateo Camacho, a junior full-stack developer based in Monterrey, Mexico. I specialize in building modern web applications with Angular, React, .NET, and Node.js. I'm passionate about creating beautiful user interfaces, scalable backend architectures, AI/ML integration, and performance optimization.",
+    "category": "bio",
+    "metadata": {
+      "type": "introduction"
+    }
+  },
+  {
+    "id": "bio-2",
+    "content": "As a developer with 2+ years of professional experience, I focus on continuous learning and building innovative projects that combine modern web technologies with AI capabilities. I'm currently open to freelance work, contract opportunities, and open source collaboration.",
+    "category": "bio",
+    "metadata": {
+      "type": "experience"
+    }
+  },
+  {
+    "id": "faq-about",
+    "content": "Question: Tell me about yourself. Who are you? Answer: I am Santos de Jesus Mateo Camacho, a full-stack developer based in Monterrey, Mexico, with 2+ years of professional experience. I specialize in building modern web and mobile applications using Angular, React, .NET, Node.js, and Flutter. I'm passionate about creating innovative projects that integrate AI capabilities, including my Voice Assistant Portfolio, Psychology App, and Avatar Web App. I'm currently available for freelance projects, contract work, and open source collaboration. You can contact me at chuchomc58@gmail.com.",
+    "category": "faq",
+    "metadata": {
+      "question": "Tell me about yourself"
+    }
+  },
+  {
+    "id": "skill-angular",
+    "content": "Angular - Proficient in building modern single-page applications using Angular 20 with TypeScript, signals, standalone components, and reactive programming with RxJS. Experience with OnPush change detection and performance optimization.",
+    "category": "skill",
+    "metadata": {
+      "technology": "Angular",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "skill-react",
+    "content": "React - Experience building user interfaces with React, including hooks, state management, and component composition patterns for scalable frontend applications.",
+    "category": "skill",
+    "metadata": {
+      "technology": "React",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "skill-dotnet",
+    "content": ".NET and C# - Experienced in building RESTful APIs, microservices, and backend systems using ASP.NET Core, Entity Framework, and modern .NET development practices. Skilled in creating scalable web services with clean architecture.",
+    "category": "skill",
+    "metadata": {
+      "technology": ".NET",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "skill-nodejs",
+    "content": "Node.js - Proficient in server-side JavaScript development with Node.js, building APIs and backend services with Express and modern JavaScript frameworks.",
+    "category": "skill",
+    "metadata": {
+      "technology": "Node.js",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "skill-typescript",
+    "content": "TypeScript - Strong expertise in TypeScript for type-safe JavaScript development, including advanced types, generics, interfaces, and modern ES6+ features.",
+    "category": "skill",
+    "metadata": {
+      "technology": "TypeScript",
+      "level": "Advanced"
+    }
+  },
+  {
+    "id": "skill-databases",
+    "content": "Databases - Experience with SQL Server and PostgreSQL for relational data, MongoDB for document-based NoSQL storage, and Redis for caching and session management. Also familiar with vector databases like Pinecone for AI applications.",
+    "category": "skill",
+    "metadata": {
+      "technology": "Databases",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "skill-azure",
+    "content": "Microsoft Azure - Experience with Azure cloud platform for deploying and managing web applications, using services like Azure App Service, Azure Functions, and cloud-based databases.",
+    "category": "skill",
+    "metadata": {
+      "technology": "Azure",
+      "level": "Beginner"
+    }
+  },
+  {
+    "id": "skill-ai",
+    "content": "AI/ML Integration - Hands-on experience integrating AI technologies including OpenAI APIs, vector databases (Pinecone), embeddings, and semantic search. Passionate about building intelligent applications that leverage modern AI capabilities.",
+    "category": "skill",
+    "metadata": {
+      "technology": "AI/ML",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "skill-flutter",
+    "content": "Flutter - Experience building cross-platform mobile applications with Flutter and Dart, including integrating AI capabilities and creating responsive user interfaces.",
+    "category": "skill",
+    "metadata": {
+      "technology": "Flutter",
+      "level": "Intermediate"
+    }
+  },
+  {
+    "id": "project-voice-assistant",
+    "content": "Voice Assistant Portfolio - An innovative voice-powered portfolio application built with Angular 20, .NET Web API, and Pinecone vector database. Features real-time speech recognition using the Web Speech API, semantic search with OpenAI embeddings, and an animated waveform visualization. Demonstrates integration of modern frontend, backend, and AI technologies.",
+    "category": "project",
+    "metadata": {
+      "name": "Voice Assistant Portfolio",
+      "technologies": "Angular 20, .NET, Pinecone, OpenAI, TypeScript, Tailwind CSS"
+    }
+  },
+  {
+    "id": "project-psychology-app",
+    "content": "Psychology App - A mobile application built with Flutter that integrates AI capabilities to provide psychological support and tools. The app demonstrates cross-platform development and AI integration in a healthcare context.",
+    "category": "project",
+    "metadata": {
+      "name": "Psychology App",
+      "technologies": "Flutter, Dart, AI Integration"
+    }
+  },
+  {
+    "id": "project-avatar-webapp",
+    "content": "Avatar Web Application - Currently developing a web application featuring an avatar that imitates the user who created it. This project combines frontend development with AI-powered personalization and avatar generation.",
+    "category": "project",
+    "metadata": {
+      "name": "Avatar Web App",
+      "technologies": "Web Development, AI, Avatar Generation"
+    }
+  },
+  {
+    "id": "faq-skills",
+    "content": "Question: What skills do you have? Answer: I have skills in Angular and React for frontend development, .NET and Node.js for backend services, TypeScript for type-safe development, databases including SQL Server, PostgreSQL, MongoDB, and Redis, Azure cloud platform, and AI/ML integration with OpenAI and Pinecone. I also have experience with Flutter for mobile development.",
+    "category": "faq",
+    "metadata": {
+      "question": "What skills do you have?"
+    }
+  },
+  {
+    "id": "faq-technologies",
+    "content": "Question: What technologies do you work with? Answer: I primarily work with Angular and React for frontend, .NET/C# and Node.js for backend services, TypeScript for type-safe development, SQL Server, PostgreSQL, MongoDB, and Redis for databases. I also use Azure cloud services and integrate AI technologies like OpenAI and Pinecone for intelligent applications.",
+    "category": "faq",
+    "metadata": {
+      "question": "What technologies do you work with?"
+    }
+  },
+  {
+    "id": "faq-projects",
+    "content": "Question: What projects have you built? Answer: I've built a Voice Assistant Portfolio with Angular, .NET, and Pinecone that uses speech recognition and semantic search. I also created a Psychology App with Flutter and AI integration, and I'm currently developing an Avatar Web App that creates personalized avatars that imitate users.",
+    "category": "faq",
+    "metadata": {
+      "question": "What projects have you built?"
+    }
+  },
+  {
+    "id": "faq-contact",
+    "content": "Question: How can I contact you? Answer: You can reach me via email at chuchomc58@gmail.com. I'm available for freelance projects, contract work, and open source collaboration.",
+    "category": "faq",
+    "metadata": {
+      "question": "How can I contact you?"
+    }
+  },
+  {
+    "id": "faq-location",
+    "content": "Question: Where are you located? Answer: I am based in Monterrey, Mexico.",
+    "category": "faq",
+    "metadata": {
+      "question": "Where are you located?"
+    }
+  },
+  {
+    "id": "faq-availability",
+    "content": "Question: Are you available for work? Answer: Yes, I'm open to freelance projects, contract work, and open source collaboration. I'm passionate about building innovative web applications and integrating AI technologies. Feel free to reach out at chuchomc58@gmail.com.",
+    "category": "faq",
+    "metadata": {
+      "question": "Are you available for work?"
+    }
+  },
+  {
+    "id": "faq-experience",
+    "content": "Question: What is your experience level? Answer: I'm a developer with 2+ years of professional experience. I focus on continuous learning and have built several projects showcasing my skills in full-stack development, including frontend with Angular and React, backend with .NET and Node.js, and AI integration.",
+    "category": "faq",
+    "metadata": {
+      "question": "What is your experience level?"
+    }
+  },
+  {
+    "id": "contact-info",
+    "content": "Contact Information: Email: chuchomc58@gmail.com. Location: Monterrey, Mexico. I'm available for freelance work, contract opportunities, and open source collaboration.",
+    "category": "contact",
+    "metadata": {
+      "email": "chuchomc58@gmail.com",
+      "location": "Monterrey, Mexico"
+    }
+  }
+]

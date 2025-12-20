@@ -1,0 +1,85 @@
+<div class="fixed inset-0 flex items-center justify-center pointer-events-none z-50">
+  <div class="flex flex-col items-center gap-4 pointer-events-auto">
+    <!-- Waveform Circle -->
+    <div
+      class="relative w-48 h-48 rounded-full border-4 bg-white flex items-center justify-center overflow-hidden transition-all duration-300"
+      [class.border-gray-800]="!isListening()"
+      [class.border-blue-500]="isListening()"
+      [class.shadow-lg]="isListening()"
+      [class.shadow-blue-500/30]="isListening()">
+
+      <!-- Waveform Visualization -->
+      <svg class="w-40 h-24 absolute" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet">
+        <path
+          [attr.d]="waveformPath()"
+          fill="none"
+          [attr.stroke]="isListening() ? '#3b82f6' : '#1f2937'"
+          stroke-width="4"
+          stroke-linecap="round"
+          class="transition-all duration-300" />
+      </svg>
+
+      <!-- Listening Indicator -->
+      @if (isListening()) {
+        <div class="absolute inset-0 rounded-full bg-blue-500/10 animate-pulse"></div>
+      }
+    </div>
+
+    <!-- Microphone Button -->
+    <button
+      (click)="toggleListening()"
+      class="w-24 h-24 rounded-full flex items-center justify-center transition-all duration-200 shadow-md hover:shadow-lg -mt-6 relative z-10 border-0 cursor-pointer"
+      [class.bg-gray-800]="!isListening()"
+      [class.hover:bg-gray-700]="!isListening()"
+      [class.bg-blue-500]="isListening()"
+      [class.hover:bg-blue-600]="isListening()"
+      [class.shadow-blue-500/50]="isListening()">
+
+      @if (isListening()) {
+        <!-- Stop Icon -->
+        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+          <rect x="6" y="6" width="12" height="12" rx="2" />
+        </svg>
+      } @else {
+        <!-- Microphone Icon -->
+        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+        </svg>
+      }
+    </button>
+
+    <!-- Status Text -->
+    <div class="text-base font-medium -mt-2" [class.text-gray-600]="!isListening()" [class.text-blue-500]="isListening()">
+      @if (isListening()) {
+        <span>Listening...</span>
+      } @else {
+        <span>Tap to speak</span>
+      }
+    </div>
+
+    <!-- Transcript Display -->
+    @if (transcript()) {
+      <div class="mt-4 px-6 py-3 bg-white rounded-lg shadow-md border border-gray-200 max-w-md">
+        <div class="text-xs text-gray-500 font-medium mb-1">You said:</div>
+        <div class="text-sm text-gray-800">{{ transcript() }}</div>
+      </div>
+    }
+
+    <!-- AI Response Display -->
+    @if (aiResponse()) {
+      <div class="mt-2 px-6 py-3 bg-blue-50 rounded-lg shadow-md border border-blue-200 max-w-md">
+        <div class="text-xs text-blue-600 font-medium mb-1">Assistant:</div>
+        <div class="text-sm text-blue-900" [class.italic]="isProcessing()">{{ aiResponse() }}</div>
+      </div>
+    }
+
+    <!-- Error Message -->
+    @if (errorMessage()) {
+      <div class="mt-4 px-6 py-3 bg-red-50 rounded-lg shadow-md border border-red-200 max-w-md">
+        <div class="text-xs text-red-600 font-medium mb-1">Error:</div>
+        <div class="text-sm text-red-800">{{ errorMessage() }}</div>
+      </div>
+    }
+  </div>
+</div>
